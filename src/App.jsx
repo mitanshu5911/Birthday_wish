@@ -3,8 +3,7 @@ import Home from "./pages/Home";
 import { Route, Routes } from "react-router-dom";
 import BirthdayCard from "./pages/BirthdayCard";
 import Chatgpt from "./pages/Chatgpt";
-import GiftReveal from "./pages/giftReveal";
-import Letter from "./component/Letter";
+import GiftReveal from "./pages/GiftReveal";
 
 function App() {
   return (
@@ -15,7 +14,7 @@ function App() {
         <Route path="/birthday-card" element={<BirthdayCard/>}/>
         <Route path="/chatGpt" element={<Chatgpt/>}/>
         <Route path="/giftBox" element={<GiftReveal/>}/>
-        {/* <Route path="/letter" element={<Letter/>} /> */}
+        
       </Routes>
   </div>
     
